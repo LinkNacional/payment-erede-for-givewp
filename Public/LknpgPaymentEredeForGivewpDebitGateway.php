@@ -421,8 +421,8 @@ class LknpgPaymentEredeForGivewpDebitGateway extends PaymentGateway
                 Give()->notices->print_frontend_notice(
                     sprintf(
                         '<strong>%1$s</strong> %2$s',
-                        esc_html__('Erro:', 'payment-gateway-e-rede-for-givewp'),
-                        esc_html__('Doação desabilitada por falta de SSL (HTTPS).', 'payment-gateway-e-rede-for-givewp')
+                        esc_html__('Error:', 'payment-gateway-e-rede-for-givewp'),
+                        esc_html__('Donation disabled due to missing SSL (HTTPS).', 'payment-gateway-e-rede-for-givewp')
                     )
                 );
 
