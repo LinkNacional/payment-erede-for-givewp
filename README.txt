@@ -5,7 +5,7 @@ Tags: payment, donation, credit, debit, card
 Requires at least: 6.9
 Requires PHP: 8.1
 Tested up to: 7.1
-Stable tag: 2.0.10
+Stable tag: 2.0.11
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -69,6 +69,16 @@ To get your E-Rede production credentials you will need to follow [this guide](h
 == Screenshots ==
 
 == Changelog ==
+= 2.0.11 =
+**12/03/2026**
+* Rename to Rede Itaú Checkout for GiveWP;
+* Show 3DS in the credit card gateway label;
+* Point GiveWP and WordPress mentions to Link Nacional pages;
+* Update minimum versions: PHP 8.1 and WordPress 6.9;
+* Source strings moved to English and full pt_BR translation;
+* Add readme-pt_BR.po for readme translation;
+* Build: PHP 8.1 in CI and translation files out of the package.
+
 = 2.0.10 =
 **03/06/2026**
 * Addition of new banners.
