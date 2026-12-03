@@ -77,7 +77,8 @@ To get your E-Rede production credentials you will need to follow [this guide](h
 * Update minimum versions: PHP 8.1 and WordPress 6.9;
 * Source strings moved to English and full pt_BR translation;
 * Add readme-pt_BR.po for readme translation;
-* Build: PHP 8.1 in CI and translation files out of the package.
+* Build: PHP 8.1 in CI and translation files out of the package;
+* Update development dependencies to fix known vulnerabilities.
 
 = 2.0.10 =
 **03/06/2026**

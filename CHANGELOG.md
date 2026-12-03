@@ -6,6 +6,7 @@
 * Strings do fonte movidas para inglês e tradução pt_BR completa.
 * Adicionado readme-pt_BR.po para tradução do readme.
 * Build: PHP 8.1 no CI e arquivos de tradução fora do pacote.
+* Dependências de desenvolvimento atualizadas para corrigir vulnerabilidades conhecidas.
 
 # 2.0.10 - 03/06/2026
 * Adição de novos banners.
