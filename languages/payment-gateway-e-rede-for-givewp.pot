@@ -1,5 +1,18 @@
-# Payment E-Rede for GiveWP
-msgid "Payment Gateway E-Rede for GiveWP"
+# Rede Itaú Checkout for GiveWP
+msgid ""
+msgstr ""
+"Project-Id-Version: payment-gateway-e-rede-for-givewp 2.0.10\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/payment-gateway-e-rede-for-givewp\n"
+"POT-Creation-Date: 2026-12-03 10:55-0300\n"
+"Language-Team: Português do Brasil\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: payment-gateway-e-rede-for-givewp\n"
+
+msgid "Rede Itaú Checkout for GiveWP"
 msgstr ""
 
 msgid "Credit and debit card payment using E-Rede"
@@ -8,10 +21,10 @@ msgstr ""
 msgid "If the option is enabled, the transaction continues without Erede 3DS 2.0 authentication."
 msgstr ""
 
-msgid "E-Rede API - Credit Card"
+msgid "E-Rede API - Credit Card 3DS"
 msgstr ""
 
-msgid "E-Rede - Credit Card"
+msgid "E-Rede - Credit Card 3DS"
 msgstr ""
 
 msgid "E-Rede API - Debit Card 3DS"
@@ -110,7 +123,7 @@ msgstr ""
 msgid "Get new features with"
 msgstr ""
 
-msgid "Payment E-Rede for GiveWP PRO."
+msgid "Rede Itaú Checkout for GiveWP PRO."
 msgstr ""
 
 msgid "Calculate exchange rates automatically for international currencies, we have full compatibility with the"

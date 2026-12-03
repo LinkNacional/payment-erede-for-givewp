@@ -243,7 +243,7 @@ class LknpgPaymentEredeForGivewp {
             __('Give WP', 'payment-gateway-e-rede-for-givewp'),
             __('version', 'payment-gateway-e-rede-for-givewp'),
             PAYMENT_EREDE_FOR_GIVEWP_MIN_GIVE_VERSION,
-            __('for the Payment Gateway E-Rede for GiveWP plugin to activate.', 'payment-gateway-e-rede-for-givewp')
+            __('for the Rede Itaú Checkout for GiveWP plugin to activate.', 'payment-gateway-e-rede-for-givewp')
         );
         
         echo wp_kses_post($message);

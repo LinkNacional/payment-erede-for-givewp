@@ -101,7 +101,7 @@ class LknpgPaymentEredeForGivewpAdmin {
             ' %1$s %2$s %3$s %4$s',
             __('Get new features with', 'payment-gateway-e-rede-for-givewp'),
             '<a href="https://www.linknacional.com.br/wordpress/" target="_blank">',
-            __('Payment E-Rede for GiveWP PRO.', 'payment-gateway-e-rede-for-givewp'),
+            __('Rede Itaú Checkout for GiveWP PRO.', 'payment-gateway-e-rede-for-givewp'),
             '</a>',
         );
 

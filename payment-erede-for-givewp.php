@@ -22,7 +22,7 @@ use Lknpg\PaymentEredeForGivewp\Includes\LknpgPaymentEredeForGivewp;
  * @package           Payment_Erede_For_Givewp
  *
  * @wordpress-plugin
- * Plugin Name:       Payment Gateway E-Rede for GiveWP
+ * Plugin Name:       Rede Itaú Checkout for GiveWP
  * Plugin URI:        https://www.linknacional.com.br/wordpress/plugins/
  * Description:       Credit and debit card payment using E-Rede
  * Version:           2.0.10

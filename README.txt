@@ -1,4 +1,4 @@
-=== Payment Gateway E-Rede for GiveWP ===
+=== Rede Itaú Checkout for GiveWP ===
 Contributors: linknacional
 Donate link: https://www.linknacional.com.br/wordpress/plugins/
 Tags: payment, donation, credit, debit, card
@@ -13,7 +13,7 @@ Credit and debit card payment using E-Rede
 
 == Description ==
 
-Introducing the Payment Gateway E-Rede for GiveWP plugin – your seamless solution for securely processing credit and debit card payments within your WordPress-powered fundraising efforts. This robust plugin extends the functionality of GiveWP, the leading donations management plugin, by seamlessly integrating E-Rede API as a trusted payment method.
+Introducing the Rede Itaú Checkout for GiveWP plugin – your seamless solution for securely processing credit and debit card payments within your WordPress-powered fundraising efforts. This robust plugin extends the functionality of GiveWP, the leading donations management plugin, by seamlessly integrating E-Rede API as a trusted payment method.
 
 Key Features:
 
@@ -25,11 +25,11 @@ Key Features:
 
 4. **Seamless Donation Experience**: Donors can now contribute seamlessly, choosing from a range of payment methods including credit and debit cards. The plugin provides a smooth and familiar checkout experience.
 
-Give your donors the convenience and security they deserve while seamlessly managing your fundraising efforts with the Payment Gateway E-Rede for GiveWP plugin. Elevate your online donations experience and watch your fundraising campaigns thrive.
+Give your donors the convenience and security they deserve while seamlessly managing your fundraising efforts with the Rede Itaú Checkout for GiveWP plugin. Elevate your online donations experience and watch your fundraising campaigns thrive.
 
 **Dependencies**
 
-Payment Gateway E-Rede for GiveWP plugin is dependent on [GiveWP plugin](https://wordpress.org/plugins/give/), please make sure GiveWP is installed and properly configured.
+Rede Itaú Checkout for GiveWP plugin is dependent on [GiveWP plugin](https://wordpress.org/plugins/give/), please make sure GiveWP is installed and properly configured.
 
 This plugin requires an active [E-Rede account](https://developer.userede.com.br/) for payment processing.  
 It connects to the E-Rede API for transaction processing:  

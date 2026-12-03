@@ -1,4 +1,4 @@
-Diretrizes de Arquitetura e Design: Payment Gateway E-Rede for GiveWP
+Diretrizes de Arquitetura e Design: Rede Itaú Checkout for GiveWP
 Versão: 2.0.10 | Contexto: Plugin WordPress de gateway de pagamento (cartão de crédito e débito) via API E-Rede, integrado ao GiveWP. Slug do Plugin: payment-erede-for-givewp
 
 ## 1. Visão Geral e Escopo

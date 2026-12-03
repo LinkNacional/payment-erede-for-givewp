@@ -1,7 +1,7 @@
 {
   "name": "payment-erede-for-givewp",
   "version": "1.0.0",
-  "description": "Payment Gateway E-Rede for GiveWP - Link Nacional",
+  "description": "Rede Itaú Checkout for GiveWP - Link Nacional",
   "repository": {
     "type": "git",
     "url": "https://github.com/LinkNacional/payment-erede-for-givewp.git"
