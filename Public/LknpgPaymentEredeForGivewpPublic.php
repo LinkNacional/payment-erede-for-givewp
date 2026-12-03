@@ -351,7 +351,7 @@ class LknpgPaymentEredeForGivewpPublic {
             $donation->status = DonationStatus::COMPLETE();
             $donation->save();
             
-            $redirect_url = give_get_success_page_uri() . '?donation_id=' . $payment_id;
+            $redirect_url = LknpgPaymentEredeForGivewpHelper::get_receipt_redirect_url((int) $payment_id);
             
             // Log de sucesso
             if ('enabled' === $configs['debug']) {

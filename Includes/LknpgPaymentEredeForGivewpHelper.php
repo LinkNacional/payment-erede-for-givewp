@@ -95,6 +95,37 @@ abstract class LknpgPaymentEredeForGivewpHelper {
         }
     }
 
+    /**
+     * Monta a URL de destino depois de um pagamento aprovado.
+     *
+     * Desde o Give 3.0 a página de recibo oficial é servida pela rota
+     * `donation-confirmation-receipt-view`, identificada pela purchase key da
+     * doação. A página antiga (`?donation_id=`) ainda é usada como fallback
+     * quando a doação não tem purchase key, para nunca deixar o doador sem
+     * destino após o 3DS.
+     *
+     * @since 1.0.0
+     *
+     * @param int $donation_id
+     *
+     * @return string
+     */
+    public static function get_receipt_redirect_url(int $donation_id): string {
+        $purchase_key = give_get_payment_meta($donation_id, '_give_payment_purchase_key', true);
+
+        if (empty($purchase_key)) {
+            return give_get_success_page_uri() . '?donation_id=' . $donation_id;
+        }
+
+        return add_query_arg(
+            array(
+                'givewp-route' => 'donation-confirmation-receipt-view',
+                'receipt-id' => $purchase_key,
+            ),
+            home_url('/')
+        );
+    }
+
     public static function format_softdescriptor_string($str) :string {
         $str = preg_replace('/[áàãâä]/ui', 'a', $str);
         $str = preg_replace('/[éèêë]/ui', 'e', $str);
