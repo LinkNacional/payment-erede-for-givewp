@@ -101,7 +101,7 @@ class LknpgPaymentEredeForGivewpAdmin {
             ' %1$s %2$s %3$s %4$s',
             __('Get new features with', 'payment-gateway-e-rede-for-givewp'),
             '<a href="https://www.linknacional.com.br/wordpress/" target="_blank">',
-            __('Payment E-Rede for GiveWP PRO.', 'payment-gateway-e-rede-for-givewp'),
+            __('Rede Itaú Checkout for GiveWP PRO.', 'payment-gateway-e-rede-for-givewp'),
             '</a>',
         );
 
@@ -134,7 +134,7 @@ class LknpgPaymentEredeForGivewpAdmin {
      * @return array
      */
     public function new_setting_section($sections) {
-        $sections['lkn-erede-credit'] = __('E-Rede API - Credit Card', 'payment-gateway-e-rede-for-givewp');
+        $sections['lkn-erede-credit'] = __('E-Rede API - Credit Card 3DS', 'payment-gateway-e-rede-for-givewp');
         $sections['lkn-erede-debit-3ds'] = __('E-Rede API - Debit Card 3DS', 'payment-gateway-e-rede-for-givewp');
 
         return $sections;
@@ -178,11 +178,10 @@ class LknpgPaymentEredeForGivewpAdmin {
                     'default' => '',
                 );
 
-                //TODO traduzir textos
                 $settings[] = array(
-                    'name' => __('Permitir doação sem descrição de transação', 'payment-gateway-e-rede-for-givewp'),
+                    'name' => __('Allow donation without transaction description', 'payment-gateway-e-rede-for-givewp'),
                     'id' => 'lkn_erede_credit_enable_transaction_without_description',
-                    'desc' => __('Habilitar esta opção permite que doações sejam feitas sem incluir uma descrição na transação.', 'payment-gateway-e-rede-for-givewp'),
+                    'desc' => __('Enabling this option allows donations to be made without including a description in the transaction.', 'payment-gateway-e-rede-for-givewp'),
                     'type' => 'radio',
                     'default' => 'disabled',
                     'options' => array(
@@ -282,11 +281,10 @@ class LknpgPaymentEredeForGivewpAdmin {
                     'default' => '',
                 );
 
-                //TODO traduzir textos
                 $settings[] = array(
-                    'name' => __('Permitir doação sem descrição de transação', 'payment-gateway-e-rede-for-givewp'),
+                    'name' => __('Allow donation without transaction description', 'payment-gateway-e-rede-for-givewp'),
                     'id' => 'lkn_erede_debit_3ds_enable_transaction_without_description',
-                    'desc' => __('Habilitar esta opção permite que doações sejam feitas sem incluir uma descrição na transação.', 'payment-gateway-e-rede-for-givewp'),
+                    'desc' => __('Enabling this option allows donations to be made without including a description in the transaction.', 'payment-gateway-e-rede-for-givewp'),
                     'type' => 'radio',
                     'default' => 'disabled',
                     'options' => array(

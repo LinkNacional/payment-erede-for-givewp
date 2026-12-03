@@ -6,8 +6,8 @@ on:
 env:
   PLUGIN_NAME: payment-gateway-e-rede-for-givewp
   DIR_NAME: payment-e-rede-for-givewp
-  PHP_VERSION: "7.4"
-  DEPLOY_TAG: "2.0.10"
+  PHP_VERSION: "8.1"
+  DEPLOY_TAG: "2.0.11"
 
 jobs:
   deploy-to-wp:
@@ -32,6 +32,8 @@ jobs:
           mkdir -p build/${{ env.PLUGIN_NAME }}
           mv ./Admin ./Includes ./languages ./Public *.php *.txt ./build/${{ env.PLUGIN_NAME }}
           cp -r vendor build/${{ env.PLUGIN_NAME }}/vendor
+          # .po/.mo/.json sao insumo de traducao: ficam no Git e saem do pacote; so o .pot vai
+          rm -f ./build/${{ env.PLUGIN_NAME }}/languages/*.po ./build/${{ env.PLUGIN_NAME }}/languages/*.mo ./build/${{ env.PLUGIN_NAME }}/languages/*.json
           find ./build -type f -exec chmod 0644 {} +
           find ./build -type d -exec chmod 0755 {} +
 

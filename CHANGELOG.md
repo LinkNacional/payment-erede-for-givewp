@@ -1,3 +1,13 @@
+# 2.0.11 - 03/12/2026
+* Renomeado para Rede Itaú Checkout for GiveWP.
+* Rótulo do gateway de crédito passa a indicar 3DS.
+* Menções a GiveWP e WordPress apontam para as páginas da Link Nacional.
+* Versões mínimas atualizadas: PHP 8.1 e WordPress 6.9.
+* Strings do fonte movidas para inglês e tradução pt_BR completa.
+* Adicionado readme-pt_BR.po para tradução do readme.
+* Build: PHP 8.1 no CI e arquivos de tradução fora do pacote.
+* Dependências de desenvolvimento atualizadas para corrigir vulnerabilidades conhecidas.
+
 # 2.0.10 - 03/06/2026
 * Adição de novos banners.
 

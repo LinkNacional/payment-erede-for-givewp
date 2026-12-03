@@ -1,0 +1,376 @@
+# Translation of Plugins - Rede Itaú Checkout for GiveWP - Stable Readme (latest release) in Portuguese (Brazil)
+# This file is distributed under the same license as the Plugins - Rede Itaú Checkout for GiveWP - Stable Readme (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-03 13:20:00+0000\n"
+"Last-Translator: Link Nacional <contato@linknacional.com>\n"
+"Language-Team: Português do Brasil\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: pt_BR\n"
+"Project-Id-Version: Plugins - Rede Itaú Checkout for GiveWP - Stable Readme (latest release)\n"
+
+#. Plugin name.
+#, gp-priority: high
+msgid "Rede Itaú Checkout for GiveWP"
+msgstr "Rede Itaú Checkout for GiveWP"
+
+#. Short description.
+#, gp-priority: high
+msgid "Credit and debit card payment using E-Rede"
+msgstr "Pagamento de cartão de crédito e débito utilizando E-Rede"
+
+#. Found in description paragraph.
+msgid ""
+"Introducing the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">Rede Itaú Checkout for GiveWP</a> plugin – your seamless solution for securely processing credit and debit card payments within your <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>-powered fundraising efforts. This robust plugin extends the functionality of <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, the leading donations management plugin, by seamlessly integrating E-Rede API as a trusted payment method."
+msgstr ""
+"Apresentando o plugin <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">Rede Itaú Checkout for GiveWP</a> – sua solução completa para processar com segurança pagamentos com cartão de crédito e débito em seus esforços de arrecadação de fundos com tecnologia <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>. Este plugin robusto amplia a funcionalidade do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, o principal plugin de gerenciamento de doações, integrando perfeitamente a API E-Rede como um método de pagamento confiável."
+
+#. Found in description paragraph.
+msgid "Key Features:"
+msgstr "Principais recursos:"
+
+#. Found in description list item.
+msgid ""
+"This plugin effortlessly integrates E-Rede's powerful payment processing capabilities into your <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> donation forms, providing your supporters with a convenient and secure payment option."
+msgstr ""
+"Este plugin integra facilmente os poderosos recursos de processamento de pagamentos do E-Rede em seus formulários de doação <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, oferecendo aos seus apoiadores uma opção de pagamento conveniente e segura."
+
+#. Found in description list item.
+msgid ""
+"Ensure peace of mind for your donors with E-Rede's robust security measures, safeguarding every transaction and protecting sensitive cardholder data."
+msgstr ""
+"Garanta tranquilidade aos seus doadores com as robustas medidas de segurança do E-Rede, protegendo todas as transações e os dados sensíveis do titular do cartão."
+
+#. Found in description list item.
+msgid ""
+"Setting up E-Rede as a payment gateway for your <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> forms is quick: the gateway has its own settings tab inside <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, with the fields needed for your E-Rede credentials."
+msgstr ""
+"Configurar o E-Rede como gateway de pagamento para seus formulários <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> é rápido: o gateway tem a própria aba de configurações dentro do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, com os campos necessários para suas credenciais do E-Rede."
+
+#. Found in description list item.
+msgid ""
+"Donors can now contribute seamlessly, choosing from a range of payment methods including credit and debit cards. The plugin provides a smooth and familiar checkout experience."
+msgstr ""
+"Os doadores agora podem contribuir de forma integrada, escolhendo entre uma variedade de métodos de pagamento, incluindo cartões de crédito e débito. O plugin oferece uma experiência de checkout tranquila e familiar."
+
+#. Found in description paragraph.
+msgid ""
+"Give your donors the convenience and security they deserve while seamlessly managing your fundraising efforts with the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">Rede Itaú Checkout for GiveWP</a> plugin. Elevate your online donations experience and watch your fundraising campaigns thrive."
+msgstr ""
+"Dê aos seus doadores a conveniência e a segurança que eles merecem enquanto gerencia perfeitamente seus esforços de arrecadação de fundos com o plugin <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">Rede Itaú Checkout for GiveWP</a>. Eleve sua experiência de doações on-line e veja suas campanhas de arrecadação prosperarem."
+
+#. Found in description paragraph.
+msgid "<strong>Dependencies</strong>"
+msgstr "<strong>Dependências</strong>"
+
+#. Found in description paragraph.
+msgid ""
+"The <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">Rede Itaú Checkout for GiveWP</a> plugin is dependent on <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, so make sure it is installed and properly configured."
+msgstr ""
+"O plugin <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">Rede Itaú Checkout for GiveWP</a> depende do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, então certifique-se de que ele esteja instalado e configurado corretamente."
+
+#. Found in description paragraph.
+msgid ""
+"This plugin requires an active <a href=\"https://developer.userede.com.br/\">E-Rede account</a> for payment processing."
+msgstr ""
+"Este plugin requer uma <a href=\"https://developer.userede.com.br/\">conta E-Rede</a> ativa para processamento de pagamentos."
+
+#. Found in description paragraph.
+msgid "<strong>Third party APIs usage</strong>"
+msgstr "<strong>Uso de APIs de terceiros</strong>"
+
+#. Found in description paragraph.
+msgid ""
+"This plugin is a payment method, it uses the <a href=\"https://developer.userede.com.br/\">E-Rede account</a> API for credit and debit card payment processing. See the <a href=\"https://www.itau.com.br/privacidade/politica-de-privacidade-e-cookies\">privacy policy</a> and <a href=\"https://developer.userede.com.br/files/termos/politica_privacidade_rede_2024.pdf\">terms of use</a>."
+msgstr ""
+"Este plugin é um método de pagamento e utiliza a API da <a href=\"https://developer.userede.com.br/\">conta E-Rede</a> para processamento de pagamentos com cartão de crédito e débito. Consulte a <a href=\"https://www.itau.com.br/privacidade/politica-de-privacidade-e-cookies\">política de privacidade</a> e os <a href=\"https://developer.userede.com.br/files/termos/politica_privacidade_rede_2024.pdf\">termos de uso</a>."
+
+#. Found in description paragraph.
+msgid "<strong>User instructions</strong>"
+msgstr "<strong>Instruções do usuário</strong>"
+
+#. Found in description list item.
+msgid ""
+"Go to <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> settings menu;"
+msgstr ""
+"Acesse o menu de configurações do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>;"
+
+#. Found in description list item.
+msgid "Search for the 'Payment gateways' tab;"
+msgstr "Procure pela aba 'Gateways de pagamento';"
+
+#. Found in description list item.
+msgid "Activate the credit or debit card payment method for your donation forms;"
+msgstr ""
+"Ative o método de pagamento com cartão de crédito ou débito para seus formulários de doação;"
+
+#. Found in description list item.
+msgid "Save;"
+msgstr "Salve;"
+
+#. Found in description list item.
+msgid "Go to the E-Rede API - Credit card or E-Rede API - Debit card 3DS tab;"
+msgstr ""
+"Acesse a aba E-Rede API - Cartão de crédito ou E-Rede API - Cartão de débito 3DS;"
+
+#. Found in description list item.
+msgid "Fill the form with your E-Rede credentials;"
+msgstr "Preencha o formulário com suas credenciais do E-Rede;"
+
+#. Found in description list item.
+msgid "Save."
+msgstr "Salve."
+
+#. Found in installation paragraph.
+msgid ""
+"Upload <code>payment-gateway-e-rede-for-givewp.zip</code> to the <code>/wp-content/plugins/</code> directory;"
+msgstr ""
+"Envie o <code>payment-gateway-e-rede-for-givewp.zip</code> para o diretório <code>/wp-content/plugins/</code>;"
+
+#. Found in installation paragraph.
+msgid ""
+"Activate the plugin through the 'Plugins' menu in <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>."
+msgstr ""
+"Ative o plugin através do menu 'Plugins' do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>."
+
+#. Found in faq header.
+msgid "How can I get my E-Rede production credentials?"
+msgstr "Como posso obter minhas credenciais de produção do E-Rede?"
+
+#. Found in faq paragraph.
+msgid ""
+"To get your E-Rede production credentials you will need to follow <a href=\"https://developer.userede.com.br/e-rede#documentacao-credenciamento\">this guide</a>."
+msgstr ""
+"Para obter suas credenciais de produção do E-Rede você precisará seguir <a href=\"https://developer.userede.com.br/e-rede#documentacao-credenciamento\">este guia</a>."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.11"
+msgstr "2.0.11"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>03/12/2026</strong>\n"
+"* Rename to Rede Itaú Checkout for GiveWP;\n"
+"* Show 3DS in the credit card gateway label;\n"
+"* Point GiveWP and WordPress mentions to Link Nacional pages;\n"
+"* Update minimum versions: PHP 8.1 and WordPress 6.9;\n"
+"* Source strings moved to English and full pt_BR translation;\n"
+"* Add readme-pt_BR.po for readme translation;\n"
+"* Build: PHP 8.1 in CI and translation files out of the package."
+msgstr ""
+"<strong>03/12/2026</strong>\n"
+"* Renomeado para Rede Itaú Checkout for GiveWP;\n"
+"* Rótulo do gateway de crédito passa a indicar 3DS;\n"
+"* Menções a GiveWP e WordPress apontam para as páginas da Link Nacional;\n"
+"* Versões mínimas atualizadas: PHP 8.1 e WordPress 6.9;\n"
+"* Strings do fonte movidas para inglês e tradução pt_BR completa;\n"
+"* Adicionado readme-pt_BR.po para tradução do readme;\n"
+"* Build: PHP 8.1 no CI e arquivos de tradução fora do pacote."
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>03/06/2026</strong>\n"
+"* Addition of new banners."
+msgstr ""
+"<strong>03/06/2026</strong>\n"
+"* Addition of new banners."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.10"
+msgstr "2.0.10"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>12/03/2026</strong>\n"
+"* Inclusion of new icons and banners."
+msgstr ""
+"<strong>12/03/2026</strong>\n"
+"* Inclusion of new icons and banners."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.9"
+msgstr "2.0.9"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>16/01/2026</strong>\n"
+"* REST API route adjustment for E-Rede."
+msgstr ""
+"<strong>16/01/2026</strong>\n"
+"* REST API route adjustment for E-Rede."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.8"
+msgstr "2.0.8"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>14/01/2026</strong>\n"
+"* Change request logic for v2 route."
+msgstr ""
+"<strong>14/01/2026</strong>\n"
+"* Change request logic for v2 route."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.7"
+msgstr "2.0.7"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>18/08/2025</strong>\n"
+"* Update debug."
+msgstr ""
+"<strong>18/08/2025</strong>\n"
+"* Update debug."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.6"
+msgstr "2.0.6"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>15/05/2025</strong>\n"
+"* Remove plugin updater."
+msgstr ""
+"<strong>15/05/2025</strong>\n"
+"* Remove plugin updater."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.5"
+msgstr "2.0.5"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>03/04/2025</strong>\n"
+"* Fix WordPress guidelines."
+msgstr ""
+"<strong>03/04/2025</strong>\n"
+"* Fix WordPress guidelines."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.4"
+msgstr "2.0.4"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>07/03/2025</strong>\n"
+"* Fix WordPress guidelines."
+msgstr ""
+"<strong>07/03/2025</strong>\n"
+"* Fix WordPress guidelines."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.3"
+msgstr "2.0.3"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>07/01/2025</strong>\n"
+"* Changed log functionality."
+msgstr ""
+"<strong>07/01/2025</strong>\n"
+"* Changed log functionality."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.2"
+msgstr "2.0.2"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>10/10/2024</strong>\n"
+"* Add link to view logs;\n"
+"* Fix donation status;"
+msgstr ""
+"<strong>10/10/2024</strong>\n"
+"* Add link to view logs;\n"
+"* Fix donation status;"
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.1"
+msgstr "2.0.1"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>14/05/2024</strong>\n"
+"* Added compatibility with GiveWP 3.0.0 template.\n"
+"* General plugin optimizations.\n"
+"* Addition of 3DS 2.0 for credit card payments."
+msgstr ""
+"<strong>14/05/2024</strong>\n"
+"* Added compatibility with GiveWP 3.0.0 template.\n"
+"* General plugin optimizations.\n"
+"* Addition of 3DS 2.0 for credit card payments."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "2.0.0"
+msgstr "2.0.0"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>22/09/2023</strong>\n"
+"* Fix a bug in translation."
+msgstr ""
+"<strong>22/09/2023</strong>\n"
+"* Fix a bug in translation."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "1.0.2"
+msgstr "1.0.2"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>20/09/2023</strong>\n"
+"* Fix a bug with front-end inputs."
+msgstr ""
+"<strong>20/09/2023</strong>\n"
+"* Fix a bug with front-end inputs."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "1.0.1"
+msgstr "1.0.1"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>04/09/2023</strong>\n"
+"* Plugin launch."
+msgstr ""
+"<strong>04/09/2023</strong>\n"
+"* Plugin launch."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "1.0.0"
+msgstr "1.0.0"

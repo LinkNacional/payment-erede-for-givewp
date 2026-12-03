@@ -243,7 +243,7 @@ class LknpgPaymentEredeForGivewp {
             __('Give WP', 'payment-gateway-e-rede-for-givewp'),
             __('version', 'payment-gateway-e-rede-for-givewp'),
             PAYMENT_EREDE_FOR_GIVEWP_MIN_GIVE_VERSION,
-            __('for the Payment Gateway E-Rede for GiveWP plugin to activate.', 'payment-gateway-e-rede-for-givewp')
+            __('for the Rede Itaú Checkout for GiveWP plugin to activate.', 'payment-gateway-e-rede-for-givewp')
         );
         
         echo wp_kses_post($message);
@@ -260,8 +260,8 @@ class LknpgPaymentEredeForGivewp {
     
                     // Determinar a página de destino com base no status
                     if ( 'success' === $status ) {
-                        // Obter a URL de sucesso do GiveWP
-                        $redirect_url = give_get_success_page_uri() . '?donation_id=' . $doacao_id;
+                        // Recibo oficial do Give (rota donation-confirmation-receipt-view)
+                        $redirect_url = LknpgPaymentEredeForGivewpHelper::get_receipt_redirect_url((int) $doacao_id);
                     } elseif ( 'failure' === $status ) {
                         // Obter a URL de falha do GiveWP
                         $redirect_url = give_get_failed_transaction_uri();

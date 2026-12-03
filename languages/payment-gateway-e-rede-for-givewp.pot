@@ -1,123 +1,268 @@
-# Payment E-Rede for GiveWP
-msgid "Payment Gateway E-Rede for GiveWP"
+# Copyright (C) 2026 Link Nacional
+# This file is distributed under the GPL-3.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Rede Itaú Checkout for GiveWP 2.0.11\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/payment-gateway-e-rede-for-givewp\n"
+"Last-Translator: Link Nacional <contato@linknacional.com>\n"
+"Language-Team: Português do Brasil\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03T16:18:06+00:00\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: payment-gateway-e-rede-for-givewp\n"
+
+#. Plugin Name of the plugin
+#: payment-erede-for-givewp.php
+msgid "Rede Itaú Checkout for GiveWP"
 msgstr ""
 
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: payment-erede-for-givewp.php
+msgid "https://www.linknacional.com.br/wordpress/plugins/"
+msgstr ""
+
+#. Description of the plugin
+#: payment-erede-for-givewp.php
 msgid "Credit and debit card payment using E-Rede"
 msgstr ""
 
-msgid "If the option is enabled, the transaction continues without Erede 3DS 2.0 authentication."
+#. Author of the plugin
+#: payment-erede-for-givewp.php
+msgid "Link Nacional"
 msgstr ""
 
-msgid "E-Rede API - Credit Card"
-msgstr ""
-
-msgid "E-Rede - Credit Card"
-msgstr ""
-
-msgid "E-Rede API - Debit Card 3DS"
-msgstr ""
-
-msgid "E-Rede - Debit Card"
-msgstr ""
-
-msgid "Environment type"
-msgstr ""
-
-msgid "Environment type to make transactions."
-msgstr ""
-
-msgid "Homologation developer environment"
-msgstr ""
-
-msgid "Production"
-msgstr ""
-
-msgid "PV"
-msgstr ""
-
-msgid "E-Rede API credential filiation number."
-msgstr ""
-
-msgid "Token"
-msgstr ""
-
-msgid "E-Rede API credential secret token."
-msgstr ""
-
-msgid "Transaction description"
-msgstr ""
-
-msgid "Description that will appear on the customer card statement, does not allow special characters or white space."
-msgstr ""
-
-msgid "Billing fields"
-msgstr ""
-
-msgid "Adds additional address fields to your donation form."
-msgstr ""
-
-msgid "Enabled"
-msgstr ""
-
-msgid "Disabled"
-msgstr ""
-
-msgid "Debug mode"
-msgstr ""
-
-msgid "Saves transaction logs for testing purposes. %sSee logs.%s"
-msgstr ""
-
-msgid "Donation"
-msgstr ""
-
-msgid "Return code:"
-msgstr ""
-
-msgid "Return message:"
-msgstr ""
-
-msgid "Transaction ID:"
-msgstr ""
-
-msgid "Transaction log in base64"
-msgstr ""
-
-msgid "Know more"
-msgstr ""
-
-msgid "Manual capture your transactions"
-msgstr ""
-
-msgid "Capture your transactions manually to avoid chargeback and card testing."
-msgstr ""
-
-msgid "Refund your transactions"
-msgstr ""
-
-msgid "Option to refund transaction amount integrated into GiveWP donation details."
-msgstr ""
-
-msgid "Donations in installments"
-msgstr ""
-
-msgid "Option for your donor to pay the donation in installments."
-msgstr ""
-
-msgid "International currency exchange"
-msgstr ""
-
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:102
 msgid "Get new features with"
 msgstr ""
 
-msgid "Payment E-Rede for GiveWP PRO."
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:104
+msgid "Rede Itaú Checkout for GiveWP PRO."
 msgstr ""
 
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:110
 msgid "Calculate exchange rates automatically for international currencies, we have full compatibility with the"
 msgstr ""
 
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:112
 msgid "Multicurrency plugin for GiveWP by Link Nacional."
 msgstr ""
 
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:118
+msgid "Manual capture your transactions"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:119
+msgid "Capture your transactions manually to avoid chargeback and card testing."
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:120
+msgid "Refund your transactions"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:121
+msgid "Option to refund transaction amount integrated into GiveWP donation details."
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:122
+msgid "Donations in installments"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:123
+msgid "Option for your donor to pay the donation in installments."
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:124
+msgid "International currency exchange"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:137
+#: Public/LknpgPaymentEredeForGivewpCreditGateway.php:48
+msgid "E-Rede API - Credit Card 3DS"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:138
+#: Public/LknpgPaymentEredeForGivewpDebitGateway.php:48
+msgid "E-Rede API - Debit Card 3DS"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:154
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:257
+msgid "Environment type"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:156
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:259
+msgid "Environment type to make transactions."
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:160
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:263
+msgid "Homologation environment for developer"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:161
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:264
+msgid "Production"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:166
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:269
+msgid "PV"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:168
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:271
+msgid "E-Rede API credential filiation number."
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:174
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:277
+msgid "Token"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:176
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:279
+msgid "E-Rede API credential secret token."
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:182
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:285
+msgid "Allow donation without transaction description"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:184
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:287
+msgid "Enabling this option allows donations to be made without including a description in the transaction."
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:188
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:210
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:239
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:291
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:313
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:329
+msgid "Enabled"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:189
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:211
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:240
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:292
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:314
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:330
+msgid "Disabled"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:195
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:298
+msgid "Transaction description"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:197
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:300
+msgid "Description that will appear on the customer card statement, does not allow special characters or white space."
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:204
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:307
+msgid "Billing fields"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:206
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:309
+msgid "Adds additional address fields to your donation form."
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:218
+msgid "If the option is enabled, the transaction continues without Erede 3DS 2.0 authentication."
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:228
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:319
+msgid "Debug mode"
+msgstr ""
+
+#. translators: 1: HTML tag 2: HTML tag end
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:232
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:323
+#, php-format
+msgid "Saves transaction logs for testing purposes. %1$sSee logs.%2$s"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:363
+msgid "Return code:"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:364
+msgid "Return message:"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:365
+msgid "Transaction ID:"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:366
+msgid "Transaction log in base64"
+msgstr ""
+
+#: Admin/LknpgPaymentEredeForGivewpAdmin.php:367
+msgid "Know more"
+msgstr ""
+
+#: Includes/LknpgPaymentEredeForGivewp.php:230
 msgid "Settings"
+msgstr ""
+
+#: Includes/LknpgPaymentEredeForGivewp.php:240
+msgid "Activation error:"
+msgstr ""
+
+#: Includes/LknpgPaymentEredeForGivewp.php:241
+msgid "You need to have"
+msgstr ""
+
+#: Includes/LknpgPaymentEredeForGivewp.php:243
+msgid "Give WP"
+msgstr ""
+
+#: Includes/LknpgPaymentEredeForGivewp.php:244
+msgid "version"
+msgstr ""
+
+#: Includes/LknpgPaymentEredeForGivewp.php:246
+msgid "for the Rede Itaú Checkout for GiveWP plugin to activate."
+msgstr ""
+
+#: Public/LknpgPaymentEredeForGivewpCreditGateway.php:56
+msgid "E-Rede - Credit Card 3DS"
+msgstr ""
+
+#: Public/LknpgPaymentEredeForGivewpCreditGateway.php:296
+msgid "Credit card payment"
+msgstr ""
+
+#: Public/LknpgPaymentEredeForGivewpCreditGateway.php:366
+#: Public/LknpgPaymentEredeForGivewpDebitGateway.php:362
+msgid "Error processing payment"
+msgstr ""
+
+#: Public/LknpgPaymentEredeForGivewpCreditGateway.php:428
+#: Public/LknpgPaymentEredeForGivewpDebitGateway.php:424
+msgid "Error:"
+msgstr ""
+
+#: Public/LknpgPaymentEredeForGivewpCreditGateway.php:429
+#: Public/LknpgPaymentEredeForGivewpDebitGateway.php:425
+msgid "Donation disabled due to missing SSL (HTTPS)."
+msgstr ""
+
+#: Public/LknpgPaymentEredeForGivewpDebitGateway.php:56
+msgid "E-Rede - Debit Card"
+msgstr ""
+
+#: Public/LknpgPaymentEredeForGivewpDebitGateway.php:288
+msgid "Debit card payment"
 msgstr ""

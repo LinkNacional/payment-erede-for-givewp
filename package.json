@@ -1,7 +1,7 @@
 {
   "name": "payment-erede-for-givewp",
   "version": "1.0.0",
-  "description": "Payment Gateway E-Rede for GiveWP - Link Nacional",
+  "description": "Rede Itaú Checkout for GiveWP - Link Nacional",
   "repository": {
     "type": "git",
     "url": "https://github.com/LinkNacional/payment-erede-for-givewp.git"
@@ -23,12 +23,19 @@
   },
   "homepage": "https://www.linknacional.com",
   "devDependencies": {
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "eslint": "^8.34.0",
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-config-standard": "^17.0.0",
     "eslint-plugin-import": "^2.27.5",
     "eslint-plugin-n": "^15.6.1",
     "eslint-plugin-promise": "^6.1.1"
+  },
+  "overrides": {
+    "brace-expansion": "1.1.22",
+    "minimatch": "3.1.5",
+    "flatted": "3.5.1",
+    "js-yaml": "4.3.2",
+    "ajv": "6.15.0"
   }
 }
