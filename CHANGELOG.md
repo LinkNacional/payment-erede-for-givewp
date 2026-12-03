@@ -1,4 +1,4 @@
-# 2.0.11 - 12/03/2026
+# 2.0.11 - 03/12/2026
 * Renomeado para Rede Itaú Checkout for GiveWP.
 * Rótulo do gateway de crédito passa a indicar 3DS.
 * Menções a GiveWP e WordPress apontam para as páginas da Link Nacional.

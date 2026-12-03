@@ -70,7 +70,7 @@ To get your E-Rede production credentials you will need to follow [this guide](h
 
 == Changelog ==
 = 2.0.11 =
-**12/03/2026**
+**03/12/2026**
 * Rename to Rede Itaú Checkout for GiveWP;
 * Show 3DS in the credit card gateway label;
 * Point GiveWP and WordPress mentions to Link Nacional pages;
