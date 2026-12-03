@@ -21,7 +21,7 @@ Key Features:
 
 2. **Secure Transactions**: Ensure peace of mind for your donors with E-Rede's robust security measures, safeguarding every transaction and protecting sensitive cardholder data.
 
-3. **User-Friendly Setup**: Setting up E-Rede as a payment gateway for your [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) forms is a breeze. Our intuitive configuration wizard guides you through the process, ensuring quick and hassle-free integration.
+3. **User-Friendly Setup**: Setting up E-Rede as a payment gateway for your [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) forms is quick: the gateway has its own settings tab inside [GiveWP](https://www.linknacional.com.br/wordpress/givewp/), with the fields needed for your E-Rede credentials.
 
 4. **Seamless Donation Experience**: Donors can now contribute seamlessly, choosing from a range of payment methods including credit and debit cards. The plugin provides a smooth and familiar checkout experience.
 
@@ -57,7 +57,7 @@ This plugin is a payment method, it uses the [E-Rede account](https://developer.
 
 == Installation ==
 
-1. Upload `payment-erede-for-givewp.zip` to the `/wp-content/plugins/` directory;
+1. Upload `payment-gateway-e-rede-for-givewp.zip` to the `/wp-content/plugins/` directory;
 2. Activate the plugin through the 'Plugins' menu in [WordPress](https://www.linknacional.com.br/wordpress/).
 
 == Frequently Asked Questions ==
@@ -67,6 +67,9 @@ This plugin is a payment method, it uses the [E-Rede account](https://developer.
 To get your E-Rede production credentials you will need to follow [this guide](https://developer.userede.com.br/e-rede#documentacao-credenciamento).
 
 == Screenshots ==
+
+1. Credit card checkout form.
+2. Debit card checkout form.
 
 == Changelog ==
 = 2.0.11 =
@@ -97,23 +100,23 @@ To get your E-Rede production credentials you will need to follow [this guide](h
 * Change request logic for v2 route.
 
 = 2.0.6 =
-**08/18/2025**
+**18/08/2025**
 * Update debug.
 
 = 2.0.5 =
-**05/15/2025**
+**15/05/2025**
 * Remove plugin updater.
 
 = 2.0.4 =
-**04/03/2025**
+**03/04/2025**
 * Fix WordPress guidelines.
 
 = 2.0.3 =
-**03/07/2025**
+**07/03/2025**
 * Fix WordPress guidelines.
 
 = 2.0.2 =
-**01/07/2025**
+**07/01/2025**
 * Changed log functionality.
 
 = 2.0.1 =
@@ -122,24 +125,27 @@ To get your E-Rede production credentials you will need to follow [this guide](h
 * Fix donation status;
 
 = 2.0.0 =
-**05/14/2024**
+**14/05/2024**
 * Added compatibility with GiveWP 3.0.0 template.
 * General plugin optimizations.
 * Addition of 3DS 2.0 for credit card payments.
 
 = 1.0.2 =
-**09/22/2023**
+**22/09/2023**
 * Fix a bug in translation.
 
 = 1.0.1 =
-**09/20/2023**
+**20/09/2023**
 * Fix a bug with front-end inputs.
 
 = 1.0.0 =
-**09/04/2023**
+**04/09/2023**
 * Plugin launch.
 
 == Upgrade Notice ==
+
+= 2.0.11 =
+* Plugin renamed to Rede Itaú Checkout for GiveWP.
 
 = 1.0.0 =
 * Plugin launch.

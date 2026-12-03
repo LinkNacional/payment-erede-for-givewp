@@ -70,6 +70,31 @@ check(
     'esperado ' . $expectedSlug
 );
 
+// Release body: o workflow precisa gerar e publicar o texto da release.
+// Sem bodyFile/body o GitHub publica a release vazia (defeito encontrado
+// comparando com payment-gateway-pix-for-givewp e lkn-mercadopago-for-givewp).
+$scripts = $dir . '/.github/scripts/generate-release-body.sh';
+$template = $dir . '/.github/release-body-template.md';
+
+check('release_body_script_exists', file_exists($scripts));
+check('release_body_template_exists', file_exists($template));
+check(
+    'main_generates_release_body',
+    false !== strpos($mainSource, 'generate-release-body.sh')
+);
+check(
+    'main_publishes_release_body',
+    false !== strpos($mainSource, 'bodyFile: "dist/release-body.md"'),
+    'release sairia sem body'
+);
+
+if (file_exists($template)) {
+    $tpl = (string) file_get_contents($template);
+    foreach (array('TESTED_UP', 'STABLE_TAG', 'VERSION_SUMMARY', 'REQUIRES_PHP', 'REQUIRES_WP') as $ph) {
+        check('template_has_' . strtolower($ph), false !== strpos($tpl, '${' . $ph . '}'));
+    }
+}
+
 echo 'checks=' . ($passed + $failed) . ' passed=' . $passed . ' failed=' . $failed . "\n";
 foreach ($failLabels as $label) {
     echo 'FAIL ' . $label . "\n";

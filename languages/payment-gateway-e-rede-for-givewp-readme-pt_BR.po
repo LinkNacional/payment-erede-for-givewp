@@ -47,9 +47,9 @@ msgstr ""
 
 #. Found in description list item.
 msgid ""
-"Setting up E-Rede as a payment gateway for your <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> forms is a breeze. Our intuitive configuration wizard guides you through the process, ensuring quick and hassle-free integration."
+"Setting up E-Rede as a payment gateway for your <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> forms is quick: the gateway has its own settings tab inside <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, with the fields needed for your E-Rede credentials."
 msgstr ""
-"Configurar o E-Rede como gateway de pagamento para seus formulários <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> é simples. Nosso assistente de configuração intuitivo orienta você durante o processo, garantindo uma integração rápida e descomplicada."
+"Configurar o E-Rede como gateway de pagamento para seus formulários <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> é rápido: o gateway tem a própria aba de configurações dentro do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, com os campos necessários para suas credenciais do E-Rede."
 
 #. Found in description list item.
 msgid ""
@@ -127,9 +127,9 @@ msgstr "Salve."
 
 #. Found in installation paragraph.
 msgid ""
-"Upload <code>payment-erede-for-givewp.zip</code> to the <code>/wp-content/plugins/</code> directory;"
+"Upload <code>payment-gateway-e-rede-for-givewp.zip</code> to the <code>/wp-content/plugins/</code> directory;"
 msgstr ""
-"Envie o <code>payment-erede-for-givewp.zip</code> para o diretório <code>/wp-content/plugins/</code>;"
+"Envie o <code>payment-gateway-e-rede-for-givewp.zip</code> para o diretório <code>/wp-content/plugins/</code>;"
 
 #. Found in installation paragraph.
 msgid ""
@@ -232,10 +232,10 @@ msgstr "2.0.7"
 #. Found in changelog paragraph.
 #, gp-priority: low
 msgid ""
-"<strong>08/18/2025</strong>\n"
+"<strong>18/08/2025</strong>\n"
 "* Update debug."
 msgstr ""
-"<strong>08/18/2025</strong>\n"
+"<strong>18/08/2025</strong>\n"
 "* Update debug."
 
 #. Found in changelog header.
@@ -246,10 +246,10 @@ msgstr "2.0.6"
 #. Found in changelog paragraph.
 #, gp-priority: low
 msgid ""
-"<strong>05/15/2025</strong>\n"
+"<strong>15/05/2025</strong>\n"
 "* Remove plugin updater."
 msgstr ""
-"<strong>05/15/2025</strong>\n"
+"<strong>15/05/2025</strong>\n"
 "* Remove plugin updater."
 
 #. Found in changelog header.
@@ -260,10 +260,10 @@ msgstr "2.0.5"
 #. Found in changelog paragraph.
 #, gp-priority: low
 msgid ""
-"<strong>04/03/2025</strong>\n"
+"<strong>03/04/2025</strong>\n"
 "* Fix WordPress guidelines."
 msgstr ""
-"<strong>04/03/2025</strong>\n"
+"<strong>03/04/2025</strong>\n"
 "* Fix WordPress guidelines."
 
 #. Found in changelog header.
@@ -274,10 +274,10 @@ msgstr "2.0.4"
 #. Found in changelog paragraph.
 #, gp-priority: low
 msgid ""
-"<strong>03/07/2025</strong>\n"
+"<strong>07/03/2025</strong>\n"
 "* Fix WordPress guidelines."
 msgstr ""
-"<strong>03/07/2025</strong>\n"
+"<strong>07/03/2025</strong>\n"
 "* Fix WordPress guidelines."
 
 #. Found in changelog header.
@@ -288,10 +288,10 @@ msgstr "2.0.3"
 #. Found in changelog paragraph.
 #, gp-priority: low
 msgid ""
-"<strong>01/07/2025</strong>\n"
+"<strong>07/01/2025</strong>\n"
 "* Changed log functionality."
 msgstr ""
-"<strong>01/07/2025</strong>\n"
+"<strong>07/01/2025</strong>\n"
 "* Changed log functionality."
 
 #. Found in changelog header.
@@ -318,12 +318,12 @@ msgstr "2.0.1"
 #. Found in changelog paragraph.
 #, gp-priority: low
 msgid ""
-"<strong>05/14/2024</strong>\n"
+"<strong>14/05/2024</strong>\n"
 "* Added compatibility with GiveWP 3.0.0 template.\n"
 "* General plugin optimizations.\n"
 "* Addition of 3DS 2.0 for credit card payments."
 msgstr ""
-"<strong>05/14/2024</strong>\n"
+"<strong>14/05/2024</strong>\n"
 "* Added compatibility with GiveWP 3.0.0 template.\n"
 "* General plugin optimizations.\n"
 "* Addition of 3DS 2.0 for credit card payments."
@@ -336,10 +336,10 @@ msgstr "2.0.0"
 #. Found in changelog paragraph.
 #, gp-priority: low
 msgid ""
-"<strong>09/22/2023</strong>\n"
+"<strong>22/09/2023</strong>\n"
 "* Fix a bug in translation."
 msgstr ""
-"<strong>09/22/2023</strong>\n"
+"<strong>22/09/2023</strong>\n"
 "* Fix a bug in translation."
 
 #. Found in changelog header.
@@ -350,10 +350,10 @@ msgstr "1.0.2"
 #. Found in changelog paragraph.
 #, gp-priority: low
 msgid ""
-"<strong>09/20/2023</strong>\n"
+"<strong>20/09/2023</strong>\n"
 "* Fix a bug with front-end inputs."
 msgstr ""
-"<strong>09/20/2023</strong>\n"
+"<strong>20/09/2023</strong>\n"
 "* Fix a bug with front-end inputs."
 
 #. Found in changelog header.
@@ -364,10 +364,10 @@ msgstr "1.0.1"
 #. Found in changelog paragraph.
 #, gp-priority: low
 msgid ""
-"<strong>09/04/2023</strong>\n"
+"<strong>04/09/2023</strong>\n"
 "* Plugin launch."
 msgstr ""
-"<strong>09/04/2023</strong>\n"
+"<strong>04/09/2023</strong>\n"
 "* Plugin launch."
 
 #. Found in changelog header.
