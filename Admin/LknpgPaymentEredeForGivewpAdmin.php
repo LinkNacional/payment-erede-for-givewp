@@ -134,7 +134,7 @@ class LknpgPaymentEredeForGivewpAdmin {
      * @return array
      */
     public function new_setting_section($sections) {
-        $sections['lkn-erede-credit'] = __('E-Rede API - Credit Card', 'payment-gateway-e-rede-for-givewp');
+        $sections['lkn-erede-credit'] = __('E-Rede API - Credit Card 3DS', 'payment-gateway-e-rede-for-givewp');
         $sections['lkn-erede-debit-3ds'] = __('E-Rede API - Debit Card 3DS', 'payment-gateway-e-rede-for-givewp');
 
         return $sections;

@@ -45,7 +45,7 @@ class LknpgPaymentEredeForGivewpCreditGateway extends PaymentGateway
      */
     public function getName(): string
     {
-        return __('E-Rede API - Credit Card', 'payment-gateway-e-rede-for-givewp');
+        return __('E-Rede API - Credit Card 3DS', 'payment-gateway-e-rede-for-givewp');
     }
 
     /**s
@@ -53,7 +53,7 @@ class LknpgPaymentEredeForGivewpCreditGateway extends PaymentGateway
      */
     public function getPaymentMethodLabel(): string
     {
-        return __('E-Rede - Credit Card', 'payment-gateway-e-rede-for-givewp');
+        return __('E-Rede - Credit Card 3DS', 'payment-gateway-e-rede-for-givewp');
     }
 
     /**
