@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-3.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Rede Itaú Checkout for GiveWP 2.0.11\n"
+"Project-Id-Version: Rede Itaú Checkout for GiveWP 2.0.12\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/payment-gateway-e-rede-for-givewp\n"
 "Last-Translator: Link Nacional <contato@linknacional.com>\n"
 "Language-Team: Português do Brasil\n"

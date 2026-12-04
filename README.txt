@@ -5,7 +5,7 @@ Tags: payment, donation, credit, debit, card
 Requires at least: 6.9
 Requires PHP: 8.1
 Tested up to: 7.1
-Stable tag: 2.0.11
+Stable tag: 2.0.12
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -72,6 +72,10 @@ To get your E-Rede production credentials you will need to follow [this guide](h
 2. Debit card checkout form.
 
 == Changelog ==
+= 2.0.12 =
+**04/12/2026**
+* Debit gateway now treats return code `00` as approval, keeping `200` for legacy responses.
+
 = 2.0.11 =
 **03/12/2026**
 * Rename to Rede Itaú Checkout for GiveWP;
@@ -143,6 +147,9 @@ To get your E-Rede production credentials you will need to follow [this guide](h
 * Plugin launch.
 
 == Upgrade Notice ==
+
+= 2.0.12 =
+* Debit gateway now accepts return code 00 as approval.
 
 = 2.0.11 =
 * Plugin renamed to Rede Itaú Checkout for GiveWP.

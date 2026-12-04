@@ -1,3 +1,6 @@
+# 2.0.12 - 04/12/2026
+* Gateway de débito passa a aceitar `00` como aprovação, mantendo `200` por compatibilidade.
+
 # 2.0.11 - 03/12/2026
 * Renomeado para Rede Itaú Checkout for GiveWP.
 * Rótulo do gateway de crédito passa a indicar 3DS.
