@@ -149,6 +149,20 @@ msgstr ""
 
 #. Found in changelog header.
 #, gp-priority: low
+msgid "2.0.12"
+msgstr "2.0.12"
+
+#. Found in changelog paragraph.
+#, gp-priority: low
+msgid ""
+"<strong>04/12/2026</strong>\n"
+"* Debit gateway now treats return code `00` as approval, keeping `200` for legacy responses."
+msgstr ""
+"<strong>04/12/2026</strong>\n"
+"* Gateway de débito passa a aceitar o código `00` como aprovação, mantendo `200` para respostas legadas."
+
+#. Found in changelog header.
+#, gp-priority: low
 msgid "2.0.11"
 msgstr "2.0.11"
 

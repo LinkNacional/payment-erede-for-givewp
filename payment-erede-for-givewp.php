@@ -25,7 +25,7 @@ use Lknpg\PaymentEredeForGivewp\Includes\LknpgPaymentEredeForGivewp;
  * Plugin Name:       Rede Itaú Checkout for GiveWP
  * Plugin URI:        https://www.linknacional.com.br/wordpress/plugins/
  * Description:       Credit and debit card payment using E-Rede
- * Version:           2.0.11
+ * Version:           2.0.12
  * Requires at least: 6.9
  * Author:            Link Nacional
  * Author URI:        https://www.linknacional.com.br/
@@ -49,7 +49,7 @@ require_once __DIR__ . '/vendor/autoload.php';
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define('PAYMENT_EREDE_FOR_GIVEWP_VERSION', '2.0.11');
+define('PAYMENT_EREDE_FOR_GIVEWP_VERSION', '2.0.12');
 
 define('PAYMENT_EREDE_FOR_GIVEWP_MIN_GIVE_VERSION', '2.31.0');
 

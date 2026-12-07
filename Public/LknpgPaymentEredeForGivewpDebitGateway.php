@@ -310,6 +310,9 @@ class LknpgPaymentEredeForGivewpDebitGateway extends PaymentGateway
             give_update_payment_meta($payment_id, 'lkn_erede_response', wp_json_encode($arrMetaData));
 
             switch ($response->returnCode) {
+                // API v2 da Rede aprova com `00`; `200` fica por compatibilidade
+                // com respostas legadas/homologação.
+                case '00':
                 case '200':
 
                     $donation->status = DonationStatus::COMPLETE();
